@@ -3,7 +3,9 @@ venv/
 __pycache__/
 *.pyc
 *.pkl
-data/raw/
+data/raw/*.csv
+data/raw/*.json
+data/raw/*.parquet
 data/processed/
 models/
 .dvc/cache/
