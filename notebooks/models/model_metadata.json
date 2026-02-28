@@ -1,0 +1,21 @@
+{
+  "trained_at": "2026-02-28T02:04:58.073377",
+  "best_config": "genre-balanced",
+  "weights": {
+    "name": "genre-balanced",
+    "w_content": 0.4,
+    "w_genre": 0.3,
+    "w_director": 0.2,
+    "w_year": 0.1,
+    "w_similarity": 0.6,
+    "w_vote": 0.3,
+    "w_popularity": 0.1
+  },
+  "metrics": 8.2,
+  "n_movies": 4803,
+  "test_movie_ids": [
+    27205,
+    603,
+    157336
+  ]
+}
